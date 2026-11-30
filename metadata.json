@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Weather",
+  "description": "Weather Intelligence application powered by Open-Meteo Geocoding and Forecast APIs with current conditions, 7-day forecast, and daily planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
